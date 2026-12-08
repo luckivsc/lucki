@@ -1,29 +1,31 @@
-# Olá, eu sou o Luciano
+<div align="center">
 
-Estudante de programação e desenvolvedor Full Stack em formação. Aqui você encontra os projetos que construí durante meus estudos.
+# Luciano
 
-## Projetos
+**Full Stack Developer in training · Desenvolvedor Full Stack em formação**
 
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [**CLIMATECH**](https://github.com/LucianoMRO/CLIMATECH) | Aplicação web para consulta de clima | HTML · CSS · JavaScript |
-| [**TRAVELTECH**](https://github.com/LucianoMRO/TRAVELTECH) | Site de viagens com foco em design responsivo | HTML · CSS · JavaScript |
-| [**LojaVirtualGamer**](https://github.com/LucianoMRO/LojaVirtualGamer) | Loja virtual de games | HTML · CSS · JavaScript |
+[LinkedIn](https://www.linkedin.com/in/lucianoro) · [Portfolio](https://lucianomro.github.io) · [X](https://x.com/lucianotech2026)
 
-## Tecnologias com as quais trabalho
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,postgres" alt="Tech stack" />
 
-**Front-end:** HTML, CSS, JavaScript, TypeScript, React
-**Back-end:** Node.js
-**Banco de dados:** SQL, PostgreSQL
+</div>
 
-## Próximos passos
+---
 
-- Aprofundar TypeScript e React
-- Construir APIs com Node.js e PostgreSQL
-- Desenvolver um projeto Full Stack completo
+## English
 
-## Vamos conversar?
+Programming student focused on Full Stack web development. I use this profile to document my studies, projects and experiments with React, TypeScript, Node.js and SQL.
 
-- LinkedIn: [in/lucianoro](https://www.linkedin.com/in/lucianoro)
-- Portfólio: [lucianomro.github.io](https://lucianomro.github.io)
-- X: [@lucianotech2026](https://x.com/lucianotech2026)
+**Projects**
+- [CLIMATECH](https://github.com/LucianoMRO/CLIMATECH): weather web application
+- [TRAVELTECH](https://github.com/LucianoMRO/TRAVELTECH): travel website
+- [LojaVirtualGamer](https://github.com/LucianoMRO/LojaVirtualGamer): virtual game store
+
+## Português
+
+Estudante de programação com foco em desenvolvimento web Full Stack. Uso este perfil para documentar meus estudos, projetos e experimentos com React, TypeScript, Node.js e SQL.
+
+**Projetos**
+- [CLIMATECH](https://github.com/LucianoMRO/CLIMATECH): aplicação web de clima
+- [TRAVELTECH](https://github.com/LucianoMRO/TRAVELTECH): site de viagens
+- [LojaVirtualGamer](https://github.com/LucianoMRO/LojaVirtualGamer): loja virtual de games
